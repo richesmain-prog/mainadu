@@ -1,0 +1,23 @@
+feature,area,priority,original,clone,notes
+Address to parcel lookup,Core loop,must,yes,yes,Live Pima County GIS. Free, no API key.
+ADU feasibility verdict,Core loop,must,yes,yes,City cap 1000 sf vs county 1250 sf. 75% of house rule applied.
+Max ADU size by right,Core loop,must,yes,yes,650 sf floor always available.
+Parcel facts table,Core loop,must,yes,yes,lot sf/ac, APN, zone, jurisdiction, owner, legal.
+Flood zone check,Core loop,must,yes,yes,FEMA NFHL point query. Zone A/AE stops the deal.
+Cost estimate,Core loop,must,yes,yes,Three routes: self-build 150, mid 180, retail 215 per sf.
+Rent estimate,Core loop,must,yes,yes,HUD SAFMR by ZIP. Defaults when ZIP has no figure.
+Cash-on-cash return,Core loop,should,yes,yes,Visible assumptions: 80% LTV 6.5% 30yr 30% opex.
+Rent needed to break even,Core loop,should,yes,yes,Computed from the self-build cost.
+Middle-housing split test,Core loop,should,unknown,yes,Arizona-only differentiator: lot >= 2x 6000 sf -> 4 units per 6000.
+Jurisdiction warning,Core loop,must,unknown,yes,JURIS_OL is a mailing place not a legal boundary. Flags the confirm step.
+Blocker checklist,Core loop,must,yes,yes,Rear yard, utilities, lot coverage, wash setbacks, HOA.
+Ready-made floor plans,Plans,should,yes,no,Phase 2. Use the City of Tucson model plan library instead of copying Parcy's.
+Place a plan on the lot,Plans,could,yes,no,Phase 2. Needs building-footprint geometry.
+Branded property report,Output,should,yes,no,Phase 2. Printable results screen is the v1 substitute.
+Print / PDF of results,Output,should,unknown,no,Phase 2. Web build already prints via the browser.
+Playbook / guide content,Content,could,yes,no,Rich already owns the Tucson ADU Playbook.
+Buy credits in app,Monetisation,skip,yes,no,Needs Apple Developer account and revenue share. Only if selling.
+Accounts / sign-in,Platform,could,yes,no,Not needed for a single-user tool.
+Map view of the parcel,Core loop,could,yes,no,Coordinates are already in the app data.
+Android app,Platform,could,no,yes,Same codebase. Expo builds Android and web from this App.tsx.
+Web app,Platform,skip,no,yes,Free side effect of Expo. Parcy has no web app.
